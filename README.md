@@ -1,4 +1,4 @@
-# Databricks Northstar
+# Python SDK Explorer
 
 ## SDK reports
 
